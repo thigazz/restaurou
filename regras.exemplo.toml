@@ -1,0 +1,8 @@
+# Copie para regras.toml e ajuste. Tudo é opcional.
+padrao = "empresa_*.zip"        # quais arquivos da pasta são backups
+max_idade_horas = 26            # backup diário às 02:00 e checagem de manhã: 26 h dá folga
+queda_tamanho_pct = 50          # alerta se o último for 50% menor que a mediana recente
+exigir_diario = true            # dia sem backup vira alerta
+janela_lacunas_dias = 14
+amostra = 5                     # arquivos comparados com a origem (use com --origem)
+obrigatorios = ["clientes.db", "vendas.csv"]   # precisam estar dentro do backup

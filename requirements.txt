@@ -1,0 +1,2 @@
+# O programa usa só a biblioteca padrão (Python 3.11+). Abaixo, só para testes.
+pytest>=8

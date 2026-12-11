@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# saídas e exemplos gerados
+saida/
+exemplos/gerado/
+regras.toml
+
+# textos pessoais de divulgação
+docs/DIVULGAR.md
+docs/POSTAR.md
